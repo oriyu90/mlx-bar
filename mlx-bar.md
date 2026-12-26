@@ -650,7 +650,7 @@ de-flake すること。互換性・機能とは無関係の観測性テスト�
 - `RELEASE_NOTES_v{version}.md`（新規作成、SHA-256は実ビルド後に追記）
 - `TEST_PLAN_v{version}.md`（新規作成）
 - `DESIGN_v{version}.md`（新規作成。**v1.6.2以降、`scripts/build-release.sh`のDMGステージングが`DESIGN_v$VERSION.md`を必須で参照するため、無いと`set -e`でビルドが止まる。** バグ修正のみのリリースでも短いもので良いので必ず置く）
-- **紹介サイトはこのリポジトリに無い。** `oriyu90/studio-rizi`の`website/projects/mlx-bar/`で更新する（`softwareVersion`のJSON-LD、kicker、動作環境表の「最新版」、手順のDMG名、`content.js`のリリース版数と日付）。**4言語ぶんあるので箇所数が多い。正確な一覧は非公開メモ側にある。** 共通ルール「htmlの更新は実装後の最終作業」に従い、DMGを公開してから行うこと。
+- **紹介サイトはこのリポジトリに無い。** `oriyu90/yukiorita`の`website/projects/mlx-bar/`で更新する（`softwareVersion`のJSON-LD、kicker、動作環境表の「最新版」、手順のDMG名、`content.js`のリリース版数と日付）。**4言語ぶんあるので箇所数が多い。正確な一覧は非公開メモ側にある。** 共通ルール「htmlの更新は実装後の最終作業」に従い、DMGを公開してから行うこと。
 
 ## ウェブサイトの多言語対応について
 

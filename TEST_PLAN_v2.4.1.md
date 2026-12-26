@@ -39,7 +39,7 @@ SHA-256は `2722c048b28b41bd8ceb725fd6ec1890bb1e94ab686d38cb6cba8d4fcbf11de6`。
 ## 5. リリース後smoke
 
 - [x] GitHub Releaseがdraft/prereleaseではなくLatest、DMGとSHA-256 sidecarを配布。
-- [x] `studio-rizi.pages.dev/projects/mlx-bar/` の4言語、ダウンロードURL、構造化データ、トップNEWSを確認。
+- [x] `yukiorita.pages.dev/projects/mlx-bar/` の4言語、ダウンロードURL、構造化データ、トップNEWSを確認。
 
 結果: GitHub Release `v2.4.1` はLatest（draft=false / prerelease=false）。studio-rizi
 `f63af88`のCloudflare Pages反映後、公開HTMLの `softwareVersion: 2.4.1`、
